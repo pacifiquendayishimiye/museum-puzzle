@@ -1,6 +1,7 @@
 
 
 <template>
+<link rel="icon" href="/vite.svg">
   <div class="game-container" :class="{ 'dark-theme': darkMode }">
     <!-- Start Screen -->
     <div v-if="!gameStarted" class="start-screen">
